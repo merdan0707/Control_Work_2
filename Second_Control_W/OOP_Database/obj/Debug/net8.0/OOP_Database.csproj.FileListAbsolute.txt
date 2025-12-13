@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\bin\Debug\net8.0\OOP_Database.exe
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\bin\Debug\net8.0\OOP_Database.deps.json
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\bin\Debug\net8.0\OOP_Database.runtimeconfig.json
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\bin\Debug\net8.0\OOP_Database.dll
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\bin\Debug\net8.0\OOP_Database.pdb
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\obj\Debug\net8.0\OOP_Database.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\obj\Debug\net8.0\OOP_Database.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\obj\Debug\net8.0\OOP_Database.AssemblyInfo.cs
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\obj\Debug\net8.0\OOP_Database.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\obj\Debug\net8.0\OOP_Database.sourcelink.json
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\obj\Debug\net8.0\OOP_Database.dll
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\obj\Debug\net8.0\refint\OOP_Database.dll
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\obj\Debug\net8.0\OOP_Database.pdb
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\obj\Debug\net8.0\OOP_Database.genruntimeconfig.cache
+C:\Users\User\Desktop\Control_Work_2\Second_Control_W\OOP_Database\obj\Debug\net8.0\ref\OOP_Database.dll
