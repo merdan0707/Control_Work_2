@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OOP_Database")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dbe8a475386232d3fcc19735b0effba9fab9112a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+90571daebee77a5bc6e00dcbafb772c88e56e3c9")]
 [assembly: System.Reflection.AssemblyProductAttribute("OOP_Database")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OOP_Database")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
